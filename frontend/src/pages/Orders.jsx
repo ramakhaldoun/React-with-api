@@ -1,0 +1,1 @@
+import {useShop} from '../context/ShopContext'; import OrderTable from '../components/OrderTable'; export default function Orders(){const {orders,loading}=useShop();return <><header><h1>Orders</h1></header>{loading?<p>Loading…</p>:<OrderTable orders={orders}/>}</>}
